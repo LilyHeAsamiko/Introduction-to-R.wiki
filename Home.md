@@ -1,1 +1,1 @@
-Summer school course.
+TAU summer school course.
